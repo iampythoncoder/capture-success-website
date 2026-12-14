@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { ACCELERATOR_FORM, NAV } from "@/lib/site";
+import { NAV, SUMMER_2027 } from "@/lib/site";
 
 export default function Nav() {
   const [open, setOpen] = useState(false);
@@ -36,14 +36,12 @@ export default function Nav() {
   return (
     <>
       <a
-        href={ACCELERATOR_FORM}
-        target="_blank"
-        rel="noopener noreferrer"
+        href={SUMMER_2027.interest}
         className="block py-2 text-center text-[13px] font-bold text-white transition-colors"
         style={{ background: "var(--color-navy)" }}
       >
-        Fall 2026 applications are open — first session Sept 14 at Frontier RTP{" "}
-        <span style={{ color: "var(--color-brand)" }}>Apply free →</span>
+        NC IDEA is backing our Summer 2027 program with a $5,000 ENGAGE grant{" "}
+        <span style={{ color: "var(--color-brand)" }}>Get notified →</span>
       </a>
       <header
         className="sticky top-0 z-50 transition-all duration-300"
@@ -85,13 +83,8 @@ export default function Nav() {
                 {item.label}
               </Link>
             ))}
-            <a
-              href={ACCELERATOR_FORM}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn btn-primary btn-sm"
-            >
-              Apply now
+            <a href={SUMMER_2027.interest} className="btn btn-primary btn-sm">
+              Summer 2027
             </a>
           </div>
 
@@ -143,13 +136,8 @@ export default function Nav() {
               {item.label}
             </Link>
           ))}
-          <a
-            href={ACCELERATOR_FORM}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn btn-primary mt-7 w-full"
-          >
-            Apply now
+          <a href={SUMMER_2027.interest} className="btn btn-primary mt-7 w-full">
+            Summer 2027 — get notified
           </a>
         </div>
       </div>

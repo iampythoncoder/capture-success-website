@@ -13,6 +13,7 @@ import {
   ALL_SHOTS,
   SESSIONS,
   SITE,
+  SUMMER_2027,
   WEEKS,
 } from "@/lib/site";
 
@@ -53,7 +54,7 @@ export default function Home() {
         <Reveal>
           <span className="pill">
             <span className="dot" />
-            Applications open · Fall 2026
+            Fall 2026 wrapped · Summer 2027 is next
           </span>
 
           <h1 className="t-hero mt-5 max-w-[16ch]">
@@ -67,13 +68,8 @@ export default function Home() {
           </p>
 
           <div className="mt-8 flex flex-wrap items-center gap-3">
-            <a
-              href={ACCELERATOR_FORM}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn btn-primary"
-            >
-              Apply to the Fall 2026 cohort
+            <a href={SUMMER_2027.interest} className="btn btn-primary">
+              Get notified for Summer 2027
             </a>
             <Link href="/accelerator" className="btn btn-outline">
               How it works
@@ -81,8 +77,8 @@ export default function Home() {
           </div>
 
           <p className="soft mt-5 text-[14.5px]">
-            {ACCELERATOR.rangeLabel} · Mondays {ACCELERATOR.time} ·{" "}
-            {ACCELERATOR.venue.name} · Free
+            Fall 2026: 25+ founders · six Mondays at {ACCELERATOR.venue.name} ·
+            next up, a three-week summer program backed by a {SUMMER_2027.grant}
           </p>
         </Reveal>
 
@@ -238,24 +234,19 @@ export default function Home() {
               The accelerator
             </p>
             <h2 className="t-h2 mt-2 max-w-[18ch]">
-              Six Mondays that move your startup forward.
+              Six Mondays that moved 25+ founders forward.
             </h2>
             <p
               className="mt-4 max-w-[46ch] text-[17px] leading-relaxed"
               style={{ color: "rgba(255,255,255,.75)" }}
             >
-              Free, in person at Frontier RTP, open to any student founder in
-              grades 9 and up. Come solo and we will match you with a team.
-              It ends in a live pitch night.
+              The Fall 2026 cohort ran free, in person at Frontier RTP, and
+              closed Oct 19 with a live Final Pitch Night. Next: a three-week
+              mini accelerator in Summer 2027, backed by a {SUMMER_2027.grant}.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <a
-                href={ACCELERATOR_FORM}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn btn-white"
-              >
-                Apply now
+              <a href={SUMMER_2027.interest} className="btn btn-white">
+                Get notified
               </a>
               <Link
                 href="/accelerator"
@@ -437,20 +428,16 @@ export default function Home() {
           <div className="on-blue mt-6 flex flex-wrap items-center justify-between gap-5 rounded-[16px] p-7">
             <div>
               <p className="text-[20px] font-extrabold tracking-[-0.025em]">
-                Want to be in the room this fall?
+                Want to be in the room next summer?
               </p>
               <p className="mt-1 text-[15px]" style={{ color: "rgba(255,255,255,.82)" }}>
-                The application takes about two minutes.
+                Three weeks, backed by a {SUMMER_2027.grant}. Dates announced
+                soon.
               </p>
             </div>
             <div className="flex flex-wrap gap-3">
-              <a
-                href={ACCELERATOR_FORM}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn btn-white"
-              >
-                Apply to the cohort
+              <a href={SUMMER_2027.interest} className="btn btn-white">
+                Get notified
               </a>
               <a
                 href={SITE.discord}

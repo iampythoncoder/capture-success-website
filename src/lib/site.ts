@@ -16,7 +16,18 @@ export const SITE = {
   discord: "https://discord.gg/YM564Y9vKS",
 } as const;
 
-/** The Fall 2026 accelerator application. */
+/** Summer 2027 — approved by NC IDEA in writing (Dec 2026); dates not yet announced. */
+export const SUMMER_2027 = {
+  name: "Summer 2027 mini accelerator",
+  format: "Three weeks",
+  grant: "$5,000 NC IDEA ENGAGE grant",
+  funder: "NC IDEA Foundation",
+  status: "Dates and applications announced soon",
+  interest:
+    "mailto:capturesuccess.inc@gmail.com?subject=Summer%202027%20mini%20accelerator%20%E2%80%94%20keep%20me%20posted",
+} as const;
+
+/** The Fall 2026 accelerator application (closed — cohort completed Oct 19, 2026). */
 export const ACCELERATOR_FORM =
   "https://docs.google.com/forms/d/e/1FAIpQLSd1Az2n2Y8jTB8rWiD5C_pKia7twh7s865IL9Af_bR9j-bN8Q/viewform";
 
@@ -653,7 +664,7 @@ export const PEOPLE: Person[] = [
   {
     name: "Saatvik Santosh",
     photo: "/media/people/saatvik-santosh.webp",
-    founder:true,
+    founder: true,
     bio: "Built the Capture Success website and handles the technical side of team projects, from web development to microcontrollers, sensors and hardware prototyping.",
     linkedin: "https://www.linkedin.com/in/saatvik-santosh-063983416/",
   },
@@ -776,6 +787,13 @@ export const PARTNERS: Partner[] = [
     href: "https://entrepreneurship.ncsu.edu/",
     role: "Ecosystem partner",
   },
+  {
+    name: "NC IDEA Foundation",
+    short: "NC IDEA",
+    logo: "/partners/nc-idea.svg",
+    href: "https://ncidea.org/",
+    role: "Grant funder",
+  },
 ];
 
 /** What partners actually do in the program. */
@@ -807,6 +825,16 @@ export const MILESTONES = [
     date: "Sept 2026",
     title: "Fall 2026 accelerator begins",
     body: "Week one ran Sept 14 at Frontier RTP — six Mondays with UNC, Launch Chapel Hill, CED, Wake Tech, and more in the room.",
+  },
+  {
+    date: "Oct 2026",
+    title: "Fall 2026 cohort wraps at Final Pitch Night",
+    body: "25+ student founders spent six Monday nights building at Frontier RTP, closing Oct 19 with live pitches to judges and the Triangle startup community.",
+  },
+  {
+    date: "Dec 2026",
+    title: "NC IDEA backs the Summer 2027 program",
+    body: "The NC IDEA Foundation approved a $5,000 ENGAGE grant to support the Summer 2027 Capture Success Student Startup Ecosystem program.",
   },
 ];
 

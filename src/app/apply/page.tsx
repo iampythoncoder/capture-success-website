@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 import ApplyForm from "@/components/ApplyForm";
 import Reveal from "@/components/Reveal";
-import { ACCELERATOR, ACCELERATOR_FORM } from "@/lib/site";
+import { ACCELERATOR, SUMMER_2027 } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Apply",
@@ -29,24 +29,23 @@ export default function ApplyPage() {
       <section className="shell pb-12">
         <Reveal>
           <a
-            href={ACCELERATOR_FORM}
-            target="_blank"
-            rel="noopener noreferrer"
+            href={SUMMER_2027.interest}
             className="on-blue flex flex-wrap items-center justify-between gap-5 rounded-[18px] p-7 transition-transform hover:-translate-y-0.5"
           >
             <div>
               <p className="text-[13px] font-bold" style={{ color: "rgba(255,255,255,.75)" }}>
-                Applying to the {ACCELERATOR.cohort} accelerator?
+                The {ACCELERATOR.cohort} cohort has wrapped — 25+ founders over
+                six Mondays at {ACCELERATOR.venue.name}.
               </p>
               <p className="mt-1 text-[19px] font-extrabold tracking-[-0.022em]">
-                That has its own two-minute application.
+                Next: the Summer 2027 mini accelerator.
               </p>
               <p className="mt-1 text-[14px]" style={{ color: "rgba(255,255,255,.75)" }}>
-                {ACCELERATOR.rangeLabel} · Mondays {ACCELERATOR.time} ·{" "}
-                {ACCELERATOR.venue.name} · Free
+                Three weeks · backed by a {SUMMER_2027.grant} · dates announced
+                soon
               </p>
             </div>
-            <span className="btn btn-white">Open the cohort application ↗</span>
+            <span className="btn btn-white">Get notified ↗</span>
           </a>
         </Reveal>
       </section>

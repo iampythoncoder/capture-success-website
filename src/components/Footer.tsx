@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ACCELERATOR, ACCELERATOR_FORM, NAV, SITE } from "@/lib/site";
+import { ACCELERATOR, NAV, SITE, SUMMER_2027 } from "@/lib/site";
 
 export default function Footer() {
   return (
@@ -59,8 +59,8 @@ export default function Footer() {
                 </a>
               </li>
               <li>
-                <a href={ACCELERATOR_FORM} target="_blank" rel="noopener noreferrer" className="text-[15px] transition-colors hover:text-[var(--color-brand)]" style={{ color: "rgba(255,255,255,.72)" }}>
-                  Apply to the cohort
+                <a href={SUMMER_2027.interest} className="text-[15px] transition-colors hover:text-[var(--color-brand)]" style={{ color: "rgba(255,255,255,.72)" }}>
+                  Summer 2027 — get notified
                 </a>
               </li>
             </ul>
@@ -72,7 +72,8 @@ export default function Footer() {
             © {new Date().getFullYear()} {SITE.legal}
           </p>
           <p className="text-[14px]" style={{ color: "rgba(255,255,255,.5)" }}>
-            Fall 2026 · {ACCELERATOR.rangeLabel} · {ACCELERATOR.venue.name}
+            Next: Summer 2027 mini accelerator · backed by an NC IDEA ENGAGE
+            grant
           </p>
         </div>
       </div>

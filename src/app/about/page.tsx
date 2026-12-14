@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import Reveal from "@/components/Reveal";
 import { IconLinkedIn } from "@/components/Icons";
-import { ACCELERATOR_FORM, PEOPLE } from "@/lib/site";
+import { SUMMER_2027, PEOPLE } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "About us",
@@ -180,13 +180,8 @@ export default function AboutPage() {
             Building something? Tell us about it.
           </p>
           <div className="flex flex-wrap gap-3">
-            <a
-              href={ACCELERATOR_FORM}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn btn-primary"
-            >
-              Apply to the cohort
+            <a href={SUMMER_2027.interest} className="btn btn-primary">
+              Summer 2027 — get notified
             </a>
             <Link href="/apply?type=founder" className="btn btn-outline">
               Apply as a founder

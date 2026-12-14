@@ -1,16 +1,14 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import Countdown from "@/components/Countdown";
 import PartnerWall from "@/components/PartnerWall";
 import Reveal from "@/components/Reveal";
 import WeekRail from "@/components/WeekRail";
 import {
   ACCELERATOR,
-  ACCELERATOR_FORM,
+  SUMMER_2027,
   BENEFITS,
   FAQ,
-  HOW_TO_JOIN,
   OPEN_NIGHTS,
   SESSIONS,
   SITE,
@@ -19,7 +17,7 @@ import {
 
 export const metadata: Metadata = {
   title: "Student Accelerator",
-  description: `A free six-week accelerator for student founders in grades 9 and up. ${ACCELERATOR.rangeLabel}, Mondays ${ACCELERATOR.time} at ${ACCELERATOR.venue.name}, ${ACCELERATOR.venue.building}.`,
+  description: `The Fall 2026 cohort ran ${ACCELERATOR.rangeLabel} at ${ACCELERATOR.venue.name} — 25+ student founders over six Mondays. Next: a three-week mini accelerator in Summer 2027, backed by a $5,000 NC IDEA ENGAGE grant.`,
 };
 
 const FACTS = [
@@ -38,7 +36,7 @@ export default function AcceleratorPage() {
         <Reveal>
           <span className="pill">
             <span className="dot" />
-            Applications open · {ACCELERATOR.cohort}
+            {ACCELERATOR.cohort} · program complete
           </span>
           <h1 className="t-hero mt-5 max-w-[15ch]">
             Six weeks to turn your idea into a real startup.
@@ -50,13 +48,8 @@ export default function AcceleratorPage() {
             startup scene.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
-            <a
-              href={ACCELERATOR_FORM}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn btn-primary"
-            >
-              Apply for the cohort
+            <a href={SUMMER_2027.interest} className="btn btn-primary">
+              Get notified for Summer 2027
             </a>
             <Link href="#weeks" className="btn btn-outline">
               See the six weeks
@@ -66,7 +59,10 @@ export default function AcceleratorPage() {
 
         <Reveal delay={90}>
           <div className="card p-6">
-            <Countdown iso={ACCELERATOR.startsAt} done={SESSIONS.length} />
+            <p className="t-kicker">Fall 2026 cohort</p>
+            <p className="t-h3 mt-3" style={{ color: "var(--color-blue)" }}>
+              Complete — 25+ founders, six Mondays
+            </p>
             <dl className="rows mt-6">
               {FACTS.map(([k, v]) => (
                 <div
@@ -96,15 +92,15 @@ export default function AcceleratorPage() {
         <Reveal>
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
-              <p className="t-kicker">The cohort so far</p>
-              <h2 className="t-h2 mt-2">Six Mondays, as they happen</h2>
+              <p className="t-kicker">The Fall 2026 sessions</p>
+              <h2 className="t-h2 mt-2">Six Mondays, as they happened</h2>
             </div>
             <p className="soft max-w-[32ch] text-[14.5px]">
               {ACCELERATOR.venue.name}, {ACCELERATOR.venue.building}
             </p>
           </div>
           <p className="t-lead prose-w mt-4">
-            Not a gallery — every frame from every session, in order, as we go.
+            Not a gallery — every frame from every session, in order.
           </p>
         </Reveal>
 
@@ -184,7 +180,7 @@ export default function AcceleratorPage() {
             <div>
               <p className="t-kicker">Open nights</p>
               <h2 className="t-h2 mt-2 max-w-[20ch]">
-                Two of the six are open to the Triangle
+                Two of the six were open to the Triangle
               </h2>
             </div>
             <p className="soft max-w-[30ch] text-[14.5px]">
@@ -193,8 +189,8 @@ export default function AcceleratorPage() {
             </p>
           </div>
           <p className="t-lead prose-w mt-4">
-            You do not have to be in the cohort to come to these. Register on
-            Luma and show up.
+            You did not have to be in the cohort to come to these — the
+            Triangle registered on Luma and showed up.
           </p>
         </Reveal>
 
@@ -275,23 +271,36 @@ export default function AcceleratorPage() {
       <section className="shell pb-20">
         <div className="tile grid gap-10 p-8 lg:grid-cols-[0.9fr_1.1fr] lg:p-12">
           <Reveal>
-            <p className="t-kicker">How to join</p>
-            <h2 className="t-h2 mt-2 max-w-[14ch]">Bring your team. Sign up.</h2>
-            <a
-              href={ACCELERATOR_FORM}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn btn-primary mt-6"
-            >
-              Open the application
+            <p className="t-kicker">Next up</p>
+            <h2 className="t-h2 mt-2 max-w-[16ch]">
+              Summer 2027: a three-week mini accelerator.
+            </h2>
+            <a href={SUMMER_2027.interest} className="btn btn-primary mt-6">
+              Get notified
             </a>
             <p className="soft mt-3 text-[14px]">
-              About two minutes — we care about the idea, not the essay.
+              One email when dates and applications open — nothing else.
             </p>
           </Reveal>
           <Reveal delay={80}>
             <div className="rows">
-              {HOW_TO_JOIN.map((h) => (
+              {[
+                {
+                  n: "01",
+                  title: "A shorter build",
+                  body: "Three weeks instead of six, sized to fit around summer plans — same problem-to-pitch arc as the fall.",
+                },
+                {
+                  n: "02",
+                  title: "Backed by NC IDEA",
+                  body: `The NC IDEA Foundation approved a ${SUMMER_2027.grant} to support the Summer 2027 program.`,
+                },
+                {
+                  n: "03",
+                  title: "Dates announced soon",
+                  body: "We are locking the venue and schedule now. Join the interest list and you will hear first.",
+                },
+              ].map((h) => (
                 <div key={h.n} className="flex gap-4 py-4 first:pt-0">
                   <span
                     className="t-num shrink-0 text-[15px]"
@@ -349,20 +358,14 @@ export default function AcceleratorPage() {
           <div className="on-blue grid items-center gap-8 rounded-[18px] p-8 lg:grid-cols-[1.1fr_0.9fr] lg:p-12">
             <div>
               <p className="text-[26px] font-extrabold leading-tight tracking-[-0.03em]">
-                Build with us this fall.
+                Build with us next summer.
               </p>
               <p className="mt-3 text-[16px]" style={{ color: "rgba(255,255,255,.85)" }}>
-                {ACCELERATOR.rangeLabel} · Mondays {ACCELERATOR.time} ·{" "}
-                {ACCELERATOR.venue.name} · Free. {WEEKS[5].title} on{" "}
-                {WEEKS[5].date}.
+                Three weeks · free · backed by a {SUMMER_2027.grant}. Dates and
+                applications announced soon.
               </p>
-              <a
-                href={ACCELERATOR_FORM}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn btn-white mt-6"
-              >
-                Open the application
+              <a href={SUMMER_2027.interest} className="btn btn-white mt-6">
+                Get notified
               </a>
             </div>
             <div className="relative aspect-[4/3] w-full overflow-hidden rounded-[14px]">
